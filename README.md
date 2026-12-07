@@ -3,11 +3,12 @@
 <p align="center">Building useful products, then making their behavior measurable and reliable.</p>
 <p align="center">
   <a href="https://tungledev.id.vn">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/l%C3%AA-thanh-t%C3%B9ng-627956453/">LinkedIn</a> ·
   <a href="https://cvia.sunstudy.app/case-study.html">Carevia engineering case study</a> ·
   <a href="https://cna.io.vn/?demo=BaoVe_Cogni2026">CogniAssess demo</a>
 </p>
 
-I am a final-year IT student at the **University of Transport and Communications, Vietnam**, with my graduation-project defense remaining and expected graduation in **February 2027**. I build AI applications and backend systems, with an interest in guardrails, deterministic validation, evaluation and operational reliability.
+I am a final-year bachelor's student in Information Technology at the **University of Transport and Communications, Vietnam**, with my graduation-project defense remaining and expected graduation in **February 2027**. My focus is LLM applications, tool-using agents, RAG, policy guardrails and evaluation, supported by reliable backend services.
 
 My work spans a team medical-administration AI project and independently developed assessment, study and digital-product applications. I care about what happens after the demo: failure handling, authorization, repeatable checks and clear evidence for engineering claims.
 
@@ -32,7 +33,8 @@ Carevia is a four-person team project; the Lab is my separate engineering extens
 
 ### Tools I use
 
-**AI & backend:** Python, FastAPI, TypeScript, Node.js, Express, SQL, Prisma, Drizzle, Socket.IO  
+**AI systems:** LLM applications, RAG, tool calling, policy validation, evaluation  
+**Backend & data:** Python, FastAPI, TypeScript, Node.js, Express, SQL, Prisma, Drizzle, Socket.IO  
 **Applications:** React, Next.js, Vite  
 **Operations:** Linux, Nginx, GitHub Actions, structured logging, evaluation scripts
 
