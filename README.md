@@ -24,6 +24,20 @@ My work spans a team medical-administration AI project and independently develop
 
 Carevia is a four-person team project; the Lab is my separate engineering extension. CogniAssess, S2G, OnlyGift and Prelynx are my independently developed projects. Public source scopes and adaptations are documented in each repository; production credentials and user datasets are excluded.
 
+### Selected AI Engineering Labs
+
+Selected coursework from my ongoing **VinUni & Vingroup Applied AI training, Cohort 5**. These exercises complement the product work above. Original submissions retain their course starter code and attribution.
+
+| Lab | Engineering focus | Scope |
+| --- | --- | --- |
+| [Day 11 · Guardrails & Red Team](https://github.com/griin-03/K5-L3B-DAY11-LeThanhTung-2A202603819-Guardrails-HITL-Responsible-AI/blob/main/outputs/lab_report.md) | Input/output checks, safe-versus-attack evaluation and leak testing | Individual coursework; small evaluation set |
+| [Day 20 · Agent Evaluation](https://github.com/griin-03/K5-L3B-Track3-Day20-LeThanhTung-2A202603819-AdvancedAgentEvaluationAndBenchmarking/blob/main/report_individual.md) | Benchmark audit, harness/simulator attribution, reliability estimates and frozen baselines | Individual coursework; offline benchmark-lite environment |
+| [Day 17 · Knowledge Base](https://github.com/griin-03/K5-L3-Track3-DAY17-LeThanhTung-2A202603819-AgentKnowledgeBase/blob/main/REPORT.md) | Comparing retrieval approaches and quality/latency/token trade-offs | Individual coursework; 25-question experiment |
+| [Day 14 · Observability](https://github.com/griin-03/K5-L3B-DAY14-LeThanhTung-2A202603819-Deployment-Benchmark-Observability/blob/main/BENCHMARK_REPORT.md) | SLOs, tail latency, load tests, metrics and tracing | Individual coursework; mock LLM upstream |
+| [Day 19 · Synthetic Dataset](https://github.com/justcoffeee/K5-L3B-Track3-DAY19-Aliba6-SyntheticDatasetLab/blob/main/TEAM.md) | Generation, grading/filtering, rejection analysis and preference pairs | Team coursework; my contribution is documented in TEAM.md |
+
+[Contribution, evidence and reproduction notes](labs/README.md). Lab results apply to their stated datasets and execution modes.
+
 ### How I approach engineering
 
 - Put deterministic checks around model output and external integrations.
